@@ -1,0 +1,364 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    color: #222;
+}
+
+/* Login Page */
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.login-box {
+    background: white;
+    padding: 35px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px #0002;
+    text-align: center;
+}
+
+.login-box h1 {
+    margin-bottom: 10px;
+    color: #243b64;
+}
+
+.login-box p {
+    margin-bottom: 20px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background: #243b64;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login-box button {
+    width: 100%;
+}
+
+button:hover {
+    background: #345b91;
+}
+
+.error {
+    color: red;
+    margin-top: 12px;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 230px;
+    height: 100vh;
+    background: #243b64;
+    color: white;
+    position: fixed;
+    padding: 25px 15px;
+}
+
+.sidebar h2 {
+    margin-bottom: 35px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 14px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+}
+
+.sidebar a:hover {
+    background: #345b91;
+}
+
+/* Main Content */
+
+.main-content {
+    margin-left: 230px;
+    padding: 30px;
+}
+
+.main-content h1 {
+    margin-bottom: 25px;
+}
+
+/* Dashboard Cards */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #0001;
+}
+
+.stat-card h3 {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.stat-card p {
+    font-size: 25px;
+    font-weight: bold;
+    color: #243b64;
+}
+
+/* Table */
+
+.table-container {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+.table-container h2 {
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+th, td {
+    padding: 13px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background: #243b64;
+    color: white;
+}
+
+.new-bill-btn {
+    display: inline-block;
+    background: #243b64;
+    color: white;
+    text-decoration: none;
+    padding: 13px 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+/* Invoice Form */
+
+.invoice-form {
+    background: white;
+    max-width: 600px;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #0001;
+}
+
+.invoice-form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+.invoice-form button {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Mobile */
+
+@media (max-width: 900px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+    /* Bill action buttons */
+
+#billActions button {
+    margin: 3px;
+    background: #243b64;
+    color: white;
+    padding: 12px 16px;
+    border-radius: 5px;
+}
+
+#billActions button:hover {
+    background: #345b91;
+}
+
+#invoiceTable button {
+    margin: 3px;
+    white-space: nowrap;
+}
+
+#invoiceTable td:last-child {
+    min-width: 260px;
+}
+/* Complete Bill Details */
+
+.table-container {
+    overflow-x: auto;
+}
+
+.table-container table {
+    min-width: 1100px;
+}
+
+/* Dashboard Action Buttons */
+
+#invoiceTable td:last-child {
+    min-width: 280px;
+}
+
+#invoiceTable button {
+    margin: 3px;
+    padding: 9px 12px;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+#invoiceTable button:hover {
+    opacity: 0.85;
+}
+
+/* Invoice Page Action Buttons */
+
+#billActions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+#billActions button {
+    background: #243b64;
+    color: white;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#billActions button:hover {
+    background: #345b91;
+}
+/* Tax Invoice Form */
+
+.invoice-form h2 {
+    color: #243b64;
+    margin: 20px 0 12px;
+}
+
+.invoice-form textarea {
+    width: 100%;
+    min-height: 75px;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    resize: vertical;
+    font-family: Arial, sans-serif;
+}
+
+.invoice-item {
+    background: #f8f9fb;
+    border: 1px solid #ddd;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+.invoice-item h3 {
+    color: #243b64;
+}
+
+.invoice-item p {
+    margin: 12px 0;
+    font-weight: bold;
+}
+
+#addItemBtn,
+#billActions button {
+    margin: 8px 5px 8px 0;
+}
+
+.remove-item-btn {
+    background: #c0392b;
+}
+
+.remove-item-btn:hover {
+    background: #a93226;
+}
+
+#billActions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+#billActions button {
+    background: #243b64;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#billActions button:hover {
+    background: #345b91;
+}
+
+#invoiceForm hr {
+    margin: 20px 0;
+    border: 0;
+    border-top: 1px solid #ddd;
+}
+}

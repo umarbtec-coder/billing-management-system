@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | Billing Management System</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>Billing System</h2>
+
+        <a href="dashboard.html">Dashboard</a>
+        <a href="invoice.html">New Bill</a>
+        <a href="#" id="logoutBtn">Logout</a>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <h1>Dashboard</h1>
+
+        <!-- Dashboard Statistics -->
+        <div class="stats">
+
+            <div class="stat-card">
+                <h3>Total Bills</h3>
+                <p id="totalBills">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Sales</h3>
+                <p id="totalSales">₹0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Paid Amount</h3>
+                <p id="paidAmount">₹0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Balance Due</h3>
+                <p id="balanceDue">₹0</p>
+            </div>
+
+        </div>
+
+        <!-- Bills Table -->
+        <div class="table-container">
+
+            <h2>All Bill Details</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Invoice No.</th>
+                        <th>Customer</th>
+                        <th>Date</th>
+                        <th>Product</th>
+                        <th>Quantity</th>
+                        <th>Price/Item</th>
+                        <th>Total Amount</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="invoiceTable"></tbody>
+
+            </table>
+
+            <p id="emptyMessage">No bills found.</p>
+
+        </div>
+
+        <a href="invoice.html" class="new-bill-btn">
+            + Create New Bill
+        </a>
+
+    </main>
+
+    <script type="module" src="js/dashboard.js"></script>
+
+</body>
+</html>

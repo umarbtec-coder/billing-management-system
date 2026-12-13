@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Tax Invoice | Billing Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2>Billing System</h2>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="invoice.html">New Bill</a>
+        <a href="index.html" id="logoutBtn">Logout</a>
+    </div>
+
+    <main class="main-content">
+
+        <h1>Create Tax Invoice</h1>
+
+        <form id="invoiceForm" class="invoice-form">
+
+            <h2>Customer Details</h2>
+
+            <label>Invoice Number</label>
+            <input type="text" id="invoiceNo" readonly>
+
+            <label>Invoice Date</label>
+            <input type="date" id="date" required>
+
+            <label>Customer Name</label>
+            <input type="text" id="customer" placeholder="Enter customer name" required>
+
+            <label>Customer Address</label>
+            <textarea id="customerAddress" placeholder="Enter customer address" required></textarea>
+
+            <label>PO Number</label>
+            <input type="text" id="poNo" placeholder="Enter PO number">
+
+            <label>PO Date</label>
+            <input type="date" id="poDate">
+
+            <hr>
+
+            <h2>Product Details</h2>
+
+            <div id="itemsContainer"></div>
+
+            <button type="button" id="addItemBtn">
+                + Add Another Product
+            </button>
+
+            <hr>
+
+            <label>Category of Service</label>
+            <input type="text" id="serviceCategory"
+                value="Works Contract Services">
+
+            <label>Payment Status (Dashboard)</label>
+            <select id="status">
+                <option value="Pending">Pending</option>
+                <option value="Paid">Paid</option>
+            </select>
+
+            <h3>Invoice Calculation</h3>
+
+            <p>Assessable Value: ₹<span id="assessableValue">0.00</span></p>
+            <p>CGST Amount: ₹<span id="cgstAmount">0.00</span></p>
+            <p>SGST Amount: ₹<span id="sgstAmount">0.00</span></p>
+            <h2>Total: ₹<span id="grandTotal">0.00</span></h2>
+
+            <button type="submit" id="saveBillBtn">Save Bill</button>
+
+            <p id="message"></p>
+
+            <div id="billActions"></div>
+
+        </form>
+
+    </main>
+
+    <script type="module" src="js/invoice.js"></script>
+
+</body>
+</html>
